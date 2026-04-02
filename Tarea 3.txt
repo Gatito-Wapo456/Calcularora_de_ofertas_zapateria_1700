@@ -1,0 +1,32 @@
+Laboratorio de INF-5100
+Tarea 3
+
+Escriba un programa en c++ para la tienda de zapatos de Don Churumusco que calcule el 
+descuento que se le aplicará a la compra de zapatos al por mayor.
+
+- Si el cliente compra mas de 10 pares de zapatos se le dará un descuento de un 10% del total de la compra.
+
+- Si el número pares de zapatos es mayor de veinte pero menor de treinta, se le dará un 20% de descuento.
+
+- Si son más treinta pares de zapatos se otorgará un 40% de descuento. 
+
+El programa deberá pedir la cantidad de pares a comprar y el precio de cada par de zapatos, y determinará 
+el monto total antes del descuento, el descuento aplicado y el total después del descuento.
+
+Ejemplo:
+
+                                  Tienda de Zapatos Don Churumusco
+                                  Sistema de Cálculo de Descuentos
+                                 Departamento de Ventas al por Mayor
+
+
+			Digite cantidad de pares de zapatos a comprar . .:    23
+			Digite el precio por par de zapato. . . . . . . .:  1800
+			
+
+			Total antes de descuento. . . . . . . . . . . . .: 41400
+			Descuento aplicado de 20% . . . . . . . . . . . .:  8280
+ 			- - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+			Total a pagar después del descuento . . . . . . .: 33120
+
+

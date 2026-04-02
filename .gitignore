@@ -1,0 +1,20 @@
+# Archivos ejecutables (el programa compilado)
+*.exe
+*.out
+*.app
+
+# Objetos y archivos temporales de compilación
+*.o
+*.obj
+
+# Archivos de configuración de Code::Blocks (o cualquier IDE)
+*.cbp
+*.layout
+*.depend
+
+# Carpetas de salida (donde se guarda el ejecutable usualmente)
+bin/
+obj/
+
+# Archivos específicos que no quieras subir (como el que mostraste)
+# 100598392.cpp
